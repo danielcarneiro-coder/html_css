@@ -47,5 +47,15 @@
     
     - Alterando o nome da branch
       git branch -m feat/aumenta-fonte-do-titulo
-      
 
+    - Enviando as alterações da branh feat/
+      git add .
+      git commit -m "Alterando o tamanho da fonte do título"
+
+      git push --set-upstream origin feat/aumenta-fonte-do-h1
+
+      git push origin
+
+    - Agora depois do merge vamos voltar para main
+      git checkout main
+      
